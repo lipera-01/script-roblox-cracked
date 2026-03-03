@@ -192,7 +192,6 @@ statusLabel.TextSize = 12
 -- FUNÇÃO DE CARREGAMENTO
 -- ========================
 local function loadScript()
-    -- Animação da barra
     TweenService:Create(
         barFill,
         TweenInfo.new(1.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
@@ -206,11 +205,8 @@ local function loadScript()
     task.wait(0.7)
     statusLabel.Text = "Pronto!"
 
-    -- =====================================================
-    -- COLOQUE O SEU SCRIPT AQUI (substitua o loadstring)
-    -- =====================================================
     local success, err = pcall(function()
-        loadstring(game:HttpGet("https://SEU_SCRIPT_AQUI.lua"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/lipera-01/script-roblox-cracked/main/script.lua"))()
     end)
 
     if success then
